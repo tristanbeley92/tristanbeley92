@@ -12,6 +12,24 @@ Away from the keyboard, you'll usually find me working on cars or working out.
 
 ---
 
+## Startups
+
+### Founderless · *Building now*
+
+An early-stage venture exploring how AI can lower the barrier to starting a company. More to share soon.
+
+[founderless.io](https://founderless.io/)
+
+### RoleColorFinder · *Cofounder & CTO · Past*
+
+A leadership-style assessment platform that maps people to one of four leadership "colors" and turns the results into reports for individuals, teams and companies. As cofounder and CTO, I led the engineering and shipped the B2B company dashboard, mobile responsiveness, a celebrity-comparison assessment, groundwork for a public API, and Sentry error monitoring before development stopped.
+
+**Tech:** React, TypeScript, Supabase (Postgres and Edge Functions), Tailwind CSS, Vercel, Sentry
+
+[rolecolorfinder.com](https://www.rolecolorfinder.com/)
+
+---
+
 ## A few things I've built
 
 <table>
@@ -95,6 +113,24 @@ I built it to cut down on adding tracks manually and get hands-on experience wit
 </td>
 </tr>
 </table>
+
+---
+
+## Research
+
+**Gym Crowding and the El Farol Bar Problem**<br>
+*SE 4457 Foundations of Multiagent Systems, Western University · Fall 2026 · Team of four*
+
+An agent-based model of when students choose to visit Western's gym, calibrated on 8,100 occupancy records parsed (partly with OCR) from 1,174 posts by @WesternWeightRm. We tested whether live or delayed crowd information reduces overcrowding. It helped only when agents had very short memories. With longer memories, the information made overcrowding worse because agents converged on the same "quiet" times. I wrote the introduction and problem formulation.
+
+**Tech:** NetLogo, Python, JavaScript · [Repo](https://github.com/hassdbouk/gym-elfarol)
+
+**Is Lab-Cultured Meat Really Sustainable? An Engineering Life-Cycle Comparison with Beef**<br>
+*ELI 4110F The Ethical Engineer, Western University · Fall 2026 · Individual*
+
+A cradle-to-gate review of published life-cycle assessments comparing cultivated meat with beef on emissions, energy, land, water and wastewater. The conclusion: cultivated meat could cut land use and remove enteric methane, but its climate benefit depends on four things not yet proven at scale. Those are growth-medium refinement, clean energy, bioreactor productivity, and what happens to land released from cattle production.
+
+[Report (PDF)](assets/research/cultivated-meat-vs-beef-lca.pdf)
 
 ---
 
